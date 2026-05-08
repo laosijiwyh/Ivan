@@ -1,0 +1,19 @@
+# Local runtime data
+data/
+reports/
+release/data/
+release/reports/
+
+# Temporary/debug files
+build/
+tmp_smoketest/
+cookies.txt
+login_payload.json
+*.pid
+*.log
+*.tmp
+*.bak
+*.exe~
+
+# Keep the packaged executable in release, but ignore root build copies.
+/labtest.exe
